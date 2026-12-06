@@ -5,7 +5,7 @@ pkl = "0.33.1"
 # for scripts/check-evaluator-parity.sh
 jq = "1.8.2"
 # for the terraform step tests (the step expects terraform to be provided by the project)
-terraform = "1.17.2"
+terraform = "1.17.3"
 
 [hooks]
 enter = "mise x -- hk install --mise"
