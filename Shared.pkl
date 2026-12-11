@@ -71,8 +71,13 @@ prettier = (Builtins.prettier) {
 local pkl_version = "0.33.1"
 local pkl_prefix = "mise x pkl@\(pkl_version) --"
 
+// hk is pinned here as well, because since hk 2.16 the pkl check runs `hk read` as module reader for `hk:` imports;
+// without an explicit version the mise shim fails outside of projects that configure hk and pkl waits forever
+// renovate: datasource=github-tags depName=jdx/hk
+local hk_version = "2.16.0"
+
 pkl = (Builtins.pkl) {
-  prefix = pkl_prefix
+  prefix = "mise x pkl@\(pkl_version) hk@\(hk_version) --"
 }
 
 // Note: supported since pkl 0.30 - https://pkl-lang.org/main/current/release-notes/0.30.html

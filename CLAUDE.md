@@ -57,7 +57,7 @@ amends "package://github.com/wetransform/hk-config/releases/download/v2.4.0/hk-c
 
 ### Tool versions
 
-All tool versions are pinned in `Shared.pkl` as module-level properties and updated automatically by Renovate. The `mise.toml` pins hk and pkl versions for this repo's own development. hk itself is pinned in `Config.pkl`, `Builtins.pkl` and `mise.toml` (updated together by Renovate's "hk" group).
+All tool versions are pinned in `Shared.pkl` as module-level properties and updated automatically by Renovate. The `mise.toml` pins hk and pkl versions for this repo's own development. hk itself is pinned in `Config.pkl`, `Builtins.pkl`, `Shared.pkl` (for the pkl step's `hk read` module reader) and `mise.toml` (updated together by Renovate's "hk" group).
 
 ### Pkl evaluation (hk 2)
 
