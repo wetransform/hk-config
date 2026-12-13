@@ -294,7 +294,7 @@ trivysecrets = new Config.Step {
 
 // https://docs.renovatebot.com/config-validation/
 // renovate: datasource=npm depName=renovate
-local renovate_version = "45.28.0"
+local renovate_version = "45.31.0"
 
 renovate = new Config.Step {
   glob =
