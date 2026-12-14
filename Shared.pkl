@@ -47,7 +47,7 @@ local node_version = "24.24.0"
 local uv_version = "0.13.15"
 
 // renovate: datasource=npm depName=prettier
-local prettier_version = "3.10.2"
+local prettier_version = "3.10.3"
 
 prettier = (Builtins.prettier) {
   // Note: all tools must be listed in a *single* `mise x` invocation. Nesting
