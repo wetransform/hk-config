@@ -74,7 +74,7 @@ local pkl_prefix = "mise x pkl@\(pkl_version) --"
 // hk is pinned here as well, because since hk 2.16 the pkl check runs `hk read` as module reader for `hk:` imports;
 // without an explicit version the mise shim fails outside of projects that configure hk and pkl waits forever
 // renovate: datasource=github-tags depName=jdx/hk
-local hk_version = "2.16.0"
+local hk_version = "2.18.0"
 
 pkl = (Builtins.pkl) {
   prefix = "mise x pkl@\(pkl_version) hk@\(hk_version) --"
